@@ -8,6 +8,8 @@
 
 新しい特殊アイテム（常駐効果あり）を作り root に登録する
 
+ [Add_Item](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_item)
+
 「Q、Fキーとスニークを連動させるキー」を使ってスキルを作ってみる
 
 オフハンド装備アイテムを作ってみる
