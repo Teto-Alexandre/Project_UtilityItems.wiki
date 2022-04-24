@@ -12,15 +12,15 @@
 
 攻撃時のコマンド実行を作ってみる
 
-・[Add_Item](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_skill1)
+・[Add_Skill1](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_skill1)
 
 「Q、Fキーとスニークを連動させるキー」を使ってスキルを作ってみる
 
-・[Add_Item](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_skill2)
+・[Add_Skill2](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_skill2)
 
 「右クリック検知キー」を使ってスキルを作ってみる
 
-・[Add_Item](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_skill3)
+・[Add_Skill3](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_skill3)
 
 オフハンド装備アイテムを作ってみる
 
