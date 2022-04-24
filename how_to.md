@@ -24,6 +24,8 @@
 
 オフハンド装備アイテムを作ってみる
 
+・[Add_Item_oh](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_item_oh)
+
 作成したアイテムの「レシピ」を「組立機」に追加し、表記する
 
 ## Highly recommended
