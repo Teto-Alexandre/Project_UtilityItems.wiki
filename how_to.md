@@ -28,6 +28,8 @@
 
 作成したアイテムの「レシピ」を「組立機」に追加し、表記する
 
+・[Add_Recipe](https://github.com/Teto-Alexandre/Project_UtilityItems/wiki/how_to-add_recipe)
+
 ## Highly recommended
 
 設置タイプのアイテムを作ってみる
